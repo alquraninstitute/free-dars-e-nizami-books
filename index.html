@@ -4,6 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark light" />
+<meta name="theme-color" content="#081a30" />
+<link rel="manifest" href="manifest.json" />
 <link rel="icon" href="data:," />
 <title>Free Dars-e-Nizami Books — فری درس نظامی کتب | میم آن لائن اکیڈمی</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1097,6 +1099,15 @@ onTap(document.querySelector('[data-nav="home"]'), function(){ go(''); });
 
   buildDarjaSelects();
 })();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  try {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    });
+  } catch (e) {}
+}
 </script>
 </body>
 </html>
