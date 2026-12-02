@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.meemacademy.darsenizamibooks",
+    "sha256_cert_fingerprints": ["34:10:32:44:7F:1F:E7:4F:19:95:87:78:25:8F:91:D8:E6:D0:3C:29:41:AF:85:8D:10:74:FD:FB:56:99:D0:11"]
+  }
+}]
